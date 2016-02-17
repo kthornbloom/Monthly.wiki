@@ -1,7 +1,7 @@
 #All Options:
 
 ### General
-<table class="rwd-table">
+<table class="rwd-table" width="100%">
 	<tbody><tr>
 		<td><b>Name</b></td>
 		<td><b>Description</b></td>
@@ -36,7 +36,7 @@
 </table>
 
 ### Event Options
-<table>
+<table width="100%">
 <tbody>
 <tr>
 		<td><b>Name</b></td>
@@ -66,7 +66,7 @@
 </table>
 
 ### Date Picker
-<table>
+<table width="100%">
 <tbody>
 <tr>
 		<td><b>Name</b></td>
