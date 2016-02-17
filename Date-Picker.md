@@ -1,7 +1,7 @@
-Date Picker
+# Date Picker
 Monthly can also function as a date picker by simply setting some options! Let's get started.
 
-HTML
+### HTML
 By default, Monthly will automatically fill whatever container it's in. Because of this, it may be useful to wrap both Monthly and the input within an element that has a smaller width.
 
     <div style="display:inline-block; width:250px;">
@@ -9,7 +9,7 @@ By default, Monthly will automatically fill whatever container it's in. Because 
         <div class="monthly" id="mycalendar2"></div>
     </div>
 
-JS
+### JS
 You'll need to let Monthly know that you'd like it to function as a date picker, and then how the date picking should work. Below is an example of the common options you would need to set.
 
     $('#mycalendar2').monthly({
