@@ -3,7 +3,7 @@
 Monthly has built-in support to display events. Let's go over how to use them!
 
 ### XML
-The events are read from an external XML or JSON. You can set it up as follows with each event within an `<event>` tag.
+The events are read from an external XML or JSON. Below is an example of an XML event list. Each event is within its own `event` tag. For a json example, browse the example files.
 
     <?xml version="1.0"?>
     <monthly>
@@ -25,7 +25,7 @@ The events are read from an external XML or JSON. You can set it up as follows w
 * If it is a single day event, leave the 'enddate' field blank
 * The 'color' field allows you to set a custom color for that event's indicator.
 * Use the 'url' field to set a hyperlink on the event.
-* Download the demo to see a JSON example.
+
 
 ### JS
 Now that we have our events set up, you'll need to set some options when initializing Monthly. Set the mode to 'event', and then provide the path to your XML file.
