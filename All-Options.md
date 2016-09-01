@@ -44,10 +44,22 @@
 		<td><b>Options</b></td>
 		<td><b>Default</b></td>
 	</tr>
+        <tr>
+		<td>dataType</td>
+		<td>Type of data file</td>
+		<td>'xml' or 'json'</td>
+		<td>'xml'</td>
+	</tr>
 	<tr>
 		<td>xmlUrl</td>
 		<td>Path to events XML file</td>
 		<td>'path/to/events.xml'</td>
+		<td>''</td>
+	</tr>
+        <tr>
+		<td>jsonUrl</td>
+		<td>Path to events JSON file</td>
+		<td>'path/to/events.json'</td>
 		<td>''</td>
 	</tr>
 	<tr>
