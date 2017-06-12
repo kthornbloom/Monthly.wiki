@@ -18,7 +18,7 @@
 		<td>mode</td>
 		<td>Events mode or normal?</td>
 		<td>'event' or 'picker'</td>
-		<td>''</td>
+		<td>'event'</td>
 	</tr>
         <tr>
 		<td>stylePast</td>
